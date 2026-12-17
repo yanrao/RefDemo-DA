@@ -7,9 +7,9 @@ demonstrating authoring workflows.
 
 ## Environments
 
-- Preview: https://main--refdemo-da--aemxsc.aem.page/
-- Live: https://main--refdemo-da--aemxsc.aem.live/
-- Repository: https://github.com/AEMXSC/RefDemo-DA
+- Preview: https://main--refdemo-da--yanrao.aem.page/
+- Live: https://main--refdemo-da--yanrao.aem.live/
+- Repository: https://github.com/yanrao/RefDemo-DA
 
 Feature branch URLs use `https://<branch>--refdemo-da--aemxsc.aem.page/`
 and `https://<branch>--refdemo-da--aemxsc.aem.live/`.
@@ -109,8 +109,8 @@ The Fragments tab reads org-level `editor.path` rows but uses only DA form-edito
 mappings within the current `/{org}/{repo}` site, for example:
 
 ```text
-editor.path | /aemxsc/refdemo-da/fragments=https://da.live/form#
-editor.path | /aemxsc/refdemo-da/data=https://da.live/form#
+editor.path | /yanrao/refdemo-da/fragments=https://da.live/form#
+editor.path | /yanrao/refdemo-da/data=https://da.live/form#
 ```
 
 Canvas mappings (including a site-wide canvas default) and mappings for other
